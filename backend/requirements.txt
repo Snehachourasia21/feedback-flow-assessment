@@ -1,0 +1,7 @@
+flask
+Flask-Cors
+SQLAlchemy
+pydantic
+pytest
+structlog
+python-dotenv
